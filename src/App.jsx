@@ -23,7 +23,7 @@ function App() {
       <BestOutfitDeal/>
       <Footer/>
       <ScrollToTop/>
-      <ProductCard/>
+      {/* <ProductCard/> */}
     </div>
   );
 }

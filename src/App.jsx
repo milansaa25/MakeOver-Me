@@ -9,6 +9,7 @@ import Accessories from "./components/Accessories";
 import Footer from "./components/Footer";
 import BestOutfitDeal from "./components/BestOutfitDeal";
 import ScrollToTop from "./components/ScrollToTop";
+import ProductCard from "./components/ProductCard";
 
 function App() {
   return (
@@ -22,6 +23,7 @@ function App() {
       <BestOutfitDeal/>
       <Footer/>
       <ScrollToTop/>
+      <ProductCard/>
     </div>
   );
 }
